@@ -1,0 +1,27 @@
+# Preserved duplicate binaries (kept locally)
+98_Duplicate_Copies_Preserved/
+
+# Internal migration, audit, and analysis artifacts (kept locally)
+MIGRATION_AUDIT.md
+MIGRATION_PLAN.md
+DUPLICATES_LOG.md
+manifest_before.json
+manifest_after.json
+00_Reference_Graphs_And_Handbook/*EXTRACTION*.md
+00_Reference_Graphs_And_Handbook/*INVENTORY*.md
+scripts/
+reorganize_pools_for_github.py
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Python bytecode & cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
