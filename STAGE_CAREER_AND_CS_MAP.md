@@ -1,6 +1,6 @@
 # 42 Curriculum — Stage-by-Stage Career, RNCP & CS Equivalency Map
 
-> Progression from **C Piscine** → **Common Core 2026 (Milestones 00–06)** → **Outer Core Specialization Arms**.
+> Progression from **Stage 0 Onboarding** ([`01_C_Piscine/00_Onboarding_Norm_And_Culture/`](./01_C_Piscine/00_Onboarding_Norm_And_Culture) — Norm v4.1, Peer Evaluation, Vogsphere, Norminette & Magrathea) → **C Piscine** → **Common Core 2026 (Milestones 00–06)** → **Outer Core Specialization Arms**.
 > Hour totals combine verified official hours from [`42-DIGITAL-HANDBOOK_V8-1.pdf`](./00_Reference_Graphs_And_Handbook/42-DIGITAL-HANDBOOK_V8-1.pdf) (Table 3) with clearly marked Intra estimates from [`CURRICULUM_HOURS_AND_OUTCOMES.md`](./CURRICULUM_HOURS_AND_OUTCOMES.md). Core Exam Ranks 02–06 add ~10h official (2h each) / ~15h est. across Milestones 02–06.
 
 ## 1. Core Progression Matrix (Piscine → Milestone 06 Graduation)
